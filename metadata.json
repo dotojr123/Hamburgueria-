@@ -1,0 +1,8 @@
+{
+  "name": "Remix Hamburgueria Smash",
+  "description": "Narrativa interativa em scroll de smash burger, Atelier 3D em Three.js e loja completa desenvolvida pela IAgencia \u0026 Roberto Oliveira.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
